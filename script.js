@@ -1,4 +1,4 @@
-let studentName = "Prateek Yadav";
+let studentName = "Navya Goyal";
 let subject1 = 85; // Web Development
 let subject2 = 88; // Python Programming
 let subject3 = 82; // CSE103
